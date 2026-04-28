@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Translation Platform</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>🌍 Translation Platform</h1>
+  <p class="credit">تم اعداعه بواسطه عبدالله علي</p>
+
+  <input type="file" id="pdfFile" accept="application/pdf">
+
+  <div class="lang-box">
+    <select id="fromLang">
+      <option value="en">English</option>
+      <option value="ar">Arabic</option>
+    </select>
+
+    <button onclick="swapLang()">⇄</button>
+
+    <select id="toLang">
+      <option value="ar">Arabic</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+
+  <button onclick="extractPDF()">📄 Extract PDF</button>
+
+  <textarea id="inputText" placeholder="Enter text..."></textarea>
+
+  <div class="buttons">
+    <button onclick="translateText()">Translate</button>
+    <button onclick="saveTranslation()">💾 Save</button>
+    <button onclick="downloadPDF()">⬇ Download PDF</button>
+  </div>
+
+  <textarea id="outputText" readonly placeholder="Translation..."></textarea>
+
+  <button onclick="showSaved()">📂 Show Saved</button>
+
+  <div id="savedBox"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
